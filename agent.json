@@ -1,0 +1,22 @@
+[
+    {
+        "name": "situation_collect_agent",
+        "description": "态势获取智能体，负责实时收集战场区域、目标、环境、兵力部署等关键军事态势信息"
+    },
+    {
+        "name": "threat_analyze_agent",
+        "description": "威胁分析智能体，对战场目标、敌方行动、潜在风险进行智能评估，生成威胁等级与预警结论"
+    },
+    {
+        "name": "task_plan_agent",
+        "description": "任务规划智能体，根据战场态势与作战目标，自动生成可执行的军事任务方案、路线与时序规划"
+    },
+    {
+        "name": "command_forward_agent",
+        "description": "指令转发智能体，负责将指挥决策指令精准下发至对应执行单元，确保指令可靠传递"
+    },
+    {
+        "name": "battle_effect_evaluate_agent",
+        "description": "作战效果评估智能体，对任务执行结果、打击效果、作战效能进行量化分析与总结报告"
+    }
+]
